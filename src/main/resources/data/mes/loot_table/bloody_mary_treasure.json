@@ -411,21 +411,6 @@
           "weight": 3
         }
       ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "mes:lore/fall_of_the_builders_2",
-          "value": "mes:lore/fall_of_the_builders_2",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:empty",
-          "weight": 14
-        }
-      ]
     }
   ]
 }
