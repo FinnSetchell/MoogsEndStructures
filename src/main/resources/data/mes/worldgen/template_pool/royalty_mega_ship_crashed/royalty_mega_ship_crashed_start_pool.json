@@ -1,0 +1,19 @@
+{
+  "name": "mes:royalty_mega_ship_crashed/royalty_mega_ship_crashed_start_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mes:1_21_9/mega_ship/royalty_mega_ship_crashed",
+        "locations": {
+          "1.21.4-1.21.8": "mes:1_21_4/mega_ship/royalty_mega_ship_crashed",
+          "1.21.9-26.3": "mes:1_21_9/mega_ship/royalty_mega_ship_crashed"
+        },
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
