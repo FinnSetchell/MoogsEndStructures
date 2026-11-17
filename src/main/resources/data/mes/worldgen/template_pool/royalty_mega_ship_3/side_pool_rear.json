@@ -1,0 +1,21 @@
+{
+  "name": "mes:royalty_mega_ship_3/side_pool_rear",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mes:26_3_0/mega_ship/royalty_mega_ship_3_rear",
+        "locations": {
+          "1.21.4": "mes:1_21_4/mega_ship/royalty_mega_ship_3_rear",
+          "1.21.5-1.21.8": "mes:1_21_5/mega_ship/royalty_mega_ship_3_rear",
+          "1.21.9-26.2": "mes:1_21_9/mega_ship/royalty_mega_ship_3_rear",
+          "26.3": "mes:26_3_0/mega_ship/royalty_mega_ship_3_rear"
+        },
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

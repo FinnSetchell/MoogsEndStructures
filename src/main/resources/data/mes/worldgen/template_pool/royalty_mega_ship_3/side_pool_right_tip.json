@@ -1,0 +1,18 @@
+{
+  "name": "mes:royalty_mega_ship_3/side_pool_right_tip",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mes:1_21_4/mega_ship/royalty_mega_ship_3_right_tip",
+        "locations": {
+          "1.21.4-26.3": "mes:1_21_4/mega_ship/royalty_mega_ship_3_right_tip"
+        },
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
