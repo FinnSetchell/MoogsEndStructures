@@ -1,0 +1,19 @@
+{
+  "name": "mes:bloody_mary/side_pool_rear",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mes:1_21_5/mega_ship/bloody_mary_rear",
+        "locations": {
+          "1.21-1.21.4": "mes:1_21_0/mega_ship/bloody_mary_rear",
+          "1.21.5-26.3": "mes:1_21_5/mega_ship/bloody_mary_rear"
+        },
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

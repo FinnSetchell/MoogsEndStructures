@@ -1,0 +1,21 @@
+{
+  "name": "mes:bloody_mary/bloody_mary_start_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mes:26_3_0/mega_ship/bloody_mary",
+        "locations": {
+          "1.21-1.21.4": "mes:1_21_0/mega_ship/bloody_mary",
+          "1.21.5": "mes:1_21_5/mega_ship/bloody_mary",
+          "1.21.6-26.2": "mes:1_21_6/mega_ship/bloody_mary",
+          "26.3": "mes:26_3_0/mega_ship/bloody_mary"
+        },
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

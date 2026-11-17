@@ -1,0 +1,20 @@
+{
+    "name": "mes:mobs/first_mate",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "moogs_structures:versioned_single_pool_element",
+                "location": "mes:1_21_5/mobs/first_mate",
+                "locations": {
+                    "1.21-1.21.1": "mes:1_21_0/mobs/first_mate",
+                    "1.21.2-1.21.4": "mes:1_21_2/mobs/first_mate",
+                    "1.21.5-26.3": "mes:1_21_5/mobs/first_mate"
+                },
+                "processors": "minecraft:empty",
+                "projection": "rigid"
+            }
+        }
+    ]
+}
