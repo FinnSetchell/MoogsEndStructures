@@ -367,7 +367,7 @@
               "destination": "mes:on_enderkeep_courtyard_maps",
               "decoration": "mansion",
               "zoom": 3,
-              "search_radius": 9,
+              "search_radius": 10,
               "skip_existing_chunks": false
             },
             {
