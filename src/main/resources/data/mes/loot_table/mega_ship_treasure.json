@@ -520,7 +520,7 @@
               "destination": "mes:on_enderkeep_courtyard_maps",
               "decoration": "mansion",
               "zoom": 3,
-              "search_radius": 5,
+              "search_radius": 7,
               "skip_existing_chunks": false
             },
             {
@@ -542,7 +542,7 @@
               "destination": "#mes:on_enderkeep_courtyard_maps",
               "decoration": "mansion",
               "zoom": 3,
-              "search_radius": 5,
+              "search_radius": 7,
               "skip_existing_chunks": false
             },
             {
