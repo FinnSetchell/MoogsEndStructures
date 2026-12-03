@@ -11,5 +11,19 @@
   "filled_map.mes.mega_ship_map": "Mega Ship Map",
   "filled_map.mes.enderskog_map": "Enderskog Map",
   "filled_map.mes.starlight_voyager_map": "Starlight Voyager Map",
-  "filled_map.mes.mythic_garden_map": "Mythic Garden Map"
+  "filled_map.mes.mythic_garden_map": "Mythic Garden Map",
+  "advancements.mes.root.title": "Ender construction",
+  "advancements.mes.root.description": "Discover one of Moog's End Structures",
+  "advancements.mes.mega_ship.title": "Ship shape",
+  "advancements.mes.mega_ship.description": "Board a Mega Ship",
+  "advancements.mes.crashed_ship.title": "Crash course",
+  "advancements.mes.crashed_ship.description": "Find a Mega Ship that came down hard",
+  "advancements.mes.ship_treasure.title": "Loot and behold",
+  "advancements.mes.ship_treasure.description": "Loot a Mega Ship's treasure chest",
+  "advancements.mes.phantom_citadel.title": "Phantom menace",
+  "advancements.mes.phantom_citadel.description": "Discover the Phantom Citadel",
+  "advancements.mes.enderskog.title": "Barking up the right tree",
+  "advancements.mes.enderskog.description": "Find Enderskog, the rarest grove in the End",
+  "advancements.mes.all_landmarks.title": "End-to-end",
+  "advancements.mes.all_landmarks.description": "Find the Enderkeep Courtyard, Phantom Citadel, a Mega Ship, Enderskog, Starlight Voyager and the Mythic Garden"
 }

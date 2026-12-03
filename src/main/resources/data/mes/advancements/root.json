@@ -1,0 +1,363 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_stone",
+      "id": "minecraft:end_stone"
+    },
+    "title": {
+      "translate": "advancements.mes.root.title",
+      "fallback": "Ender construction"
+    },
+    "description": {
+      "translate": "advancements.mes.root.description",
+      "fallback": "Discover one of Moog's End Structures"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "astral_hideaway": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:astral_hideaway",
+            "structures": [
+              "mes:astral_hideaway"
+            ]
+          }
+        }
+      }
+    },
+    "astral_meteorite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:astral_meteorite",
+            "structures": [
+              "mes:astral_meteorite"
+            ]
+          }
+        }
+      }
+    },
+    "ender_spire": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:ender_spire",
+            "structures": [
+              "mes:ender_spire"
+            ]
+          }
+        }
+      }
+    },
+    "enderbloom_grove": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:enderbloom_grove",
+            "structures": [
+              "mes:enderbloom_grove"
+            ]
+          }
+        }
+      }
+    },
+    "enderkeep_courtyard": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:enderkeep_courtyard",
+            "structures": [
+              "mes:enderkeep_courtyard"
+            ]
+          }
+        }
+      }
+    },
+    "enderpin_spikes": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:enderpin_spikes",
+            "structures": [
+              "mes:enderpin_spikes"
+            ]
+          }
+        }
+      }
+    },
+    "enderskog": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:enderskog",
+            "structures": [
+              "mes:enderskog"
+            ]
+          }
+        }
+      }
+    },
+    "enderwatch_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:enderwatch_tower",
+            "structures": [
+              "mes:enderwatch_tower"
+            ]
+          }
+        }
+      }
+    },
+    "endscraps": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:endscraps",
+            "structures": [
+              "mes:endscraps"
+            ]
+          }
+        }
+      }
+    },
+    "manuscript_shrine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:manuscript_shrine",
+            "structures": [
+              "mes:manuscript_shrine"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship",
+            "structures": [
+              "mes:mega_ship"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_basic": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_basic",
+            "structures": [
+              "mes:mega_ship_basic"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_deepslate",
+            "structures": [
+              "mes:mega_ship_deepslate"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_deepslate_2",
+            "structures": [
+              "mes:mega_ship_deepslate_2"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_deepslate_3",
+            "structures": [
+              "mes:mega_ship_deepslate_3"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_crashed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_crashed",
+            "structures": [
+              "mes:mega_ship_crashed"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_crashed_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_crashed_2",
+            "structures": [
+              "mes:mega_ship_crashed_2"
+            ]
+          }
+        }
+      }
+    },
+    "mega_ship_crashed_deepslate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mega_ship_crashed_deepslate",
+            "structures": [
+              "mes:mega_ship_crashed_deepslate"
+            ]
+          }
+        }
+      }
+    },
+    "monolith": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:monolith",
+            "structures": [
+              "mes:monolith"
+            ]
+          }
+        }
+      }
+    },
+    "mythic_garden": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:mythic_garden",
+            "structures": [
+              "mes:mythic_garden"
+            ]
+          }
+        }
+      }
+    },
+    "phantom_citadel": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:phantom_citadel",
+            "structures": [
+              "mes:phantom_citadel"
+            ]
+          }
+        }
+      }
+    },
+    "placid_prairie": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:placid_prairie",
+            "structures": [
+              "mes:placid_prairie"
+            ]
+          }
+        }
+      }
+    },
+    "ruined_pillar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:ruined_pillar",
+            "structures": [
+              "mes:ruined_pillar"
+            ]
+          }
+        }
+      }
+    },
+    "starlight_voyager": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mes:starlight_voyager",
+            "structures": [
+              "mes:starlight_voyager"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "astral_hideaway",
+      "astral_meteorite",
+      "ender_spire",
+      "enderbloom_grove",
+      "enderkeep_courtyard",
+      "enderpin_spikes",
+      "enderskog",
+      "enderwatch_tower",
+      "endscraps",
+      "manuscript_shrine",
+      "mega_ship",
+      "mega_ship_basic",
+      "mega_ship_deepslate",
+      "mega_ship_deepslate_2",
+      "mega_ship_deepslate_3",
+      "mega_ship_crashed",
+      "mega_ship_crashed_2",
+      "mega_ship_crashed_deepslate",
+      "monolith",
+      "mythic_garden",
+      "phantom_citadel",
+      "placid_prairie",
+      "ruined_pillar",
+      "starlight_voyager"
+    ]
+  ]
+}
