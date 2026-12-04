@@ -6,7 +6,7 @@
     },
     "title": {
       "translate": "advancements.mes.root.title",
-      "fallback": "Ender construction"
+      "fallback": "Moog's End Structures"
     },
     "description": {
       "translate": "advancements.mes.root.description",
