@@ -7,12 +7,17 @@
 ### Added
 - End chests can hold maps that lead to the Enderkeep Courtyard, the Phantom Citadel, the Mystical Archway, the Mega Ship, the Enderskog, the Starlight Voyager and the Mythic Garden
   - The Astral Hideaway's and the Manuscript Shrine's chests are no longer empty: each holds a map
+- Three royal mega ships built from pale oak, on Minecraft 1.21.4 and newer: two still flying with a royal crew and captain aboard, and one crashed
+  - They are the rarest mega ships and hold the richest treasure
+  - Mega Ship Maps can lead to them
+- The Bloody Mary, a black and red pirate ship crewed by skeleton pirates in worn netherite
+  - Mega Ship Maps can lead to it too
+- Added advancements for finding the Mega Ship, crashed ships, the Phantom Citadel and Enderskog, looting the ship's treasure, and a challenge for finding every End landmark
 
 ### Changed
 - The Phantom Citadel's spawners now pick endermen or phantoms at random
 - A spawner in the crashed deepslate mega ship that did nothing now spawns endermen
-- Now requires Moog's Structure Lib 4.0.0 or newer
-- Now needs Moog's Structure Lib 3.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - Chests in the End structures now hold End loot (ender pearls, chorus fruit, shulker shells and more) instead of End city treasure, with the best of it in the hardest places to reach
 - End chests can now hold a spire armor trim or dragon's breath
 
