@@ -1,0 +1,43 @@
+{
+  "parent": "mes:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:chorus_flower"
+    },
+    "title": {
+      "translate": "advancements.mes.enderskog.title",
+      "fallback": "Barking up the right tree"
+    },
+    "description": {
+      "translate": "advancements.mes.enderskog.description",
+      "fallback": "Find Enderskog, the rarest grove in the End"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "enderskog": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:enderskog"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "enderskog"
+    ]
+  ]
+}

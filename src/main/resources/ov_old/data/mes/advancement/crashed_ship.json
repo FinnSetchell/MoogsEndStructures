@@ -1,0 +1,83 @@
+{
+  "parent": "mes:mega_ship",
+  "display": {
+    "icon": {
+      "id": "minecraft:cobweb"
+    },
+    "title": {
+      "translate": "advancements.mes.crashed_ship.title",
+      "fallback": "Crash course"
+    },
+    "description": {
+      "translate": "advancements.mes.crashed_ship.description",
+      "fallback": "Find a Mega Ship that came down hard"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mega_ship_crashed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mes:mega_ship_crashed"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mega_ship_crashed_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mes:mega_ship_crashed_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mega_ship_crashed_deepslate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mes:mega_ship_crashed_deepslate"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mega_ship_crashed",
+      "mega_ship_crashed_2",
+      "mega_ship_crashed_deepslate"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "mes:mega_ship",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.mes.ship_treasure.title",
+      "fallback": "Loot and behold"
+    },
+    "description": {
+      "translate": "advancements.mes.ship_treasure.description",
+      "fallback": "Loot a Mega Ship's treasure chest"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": [
+          "mes:mega_ship_treasure"
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot"
+    ]
+  ]
+}

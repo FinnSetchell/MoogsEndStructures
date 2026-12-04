@@ -1,0 +1,111 @@
+{
+  "parent": "mes:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:purpur_block"
+    },
+    "title": {
+      "translate": "advancements.mes.mega_ship.title",
+      "fallback": "Ship shape"
+    },
+    "description": {
+      "translate": "advancements.mes.mega_ship.description",
+      "fallback": "Board a Mega Ship"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mega_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:mega_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mega_ship_basic": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:mega_ship_basic"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:mega_ship_deepslate"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:mega_ship_deepslate_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mega_ship_deepslate_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:mega_ship_deepslate_3"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mega_ship",
+      "mega_ship_basic",
+      "mega_ship_deepslate",
+      "mega_ship_deepslate_2",
+      "mega_ship_deepslate_3"
+    ]
+  ]
+}

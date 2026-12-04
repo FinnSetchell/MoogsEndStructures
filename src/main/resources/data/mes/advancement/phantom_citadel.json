@@ -1,0 +1,43 @@
+{
+  "parent": "mes:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "translate": "advancements.mes.phantom_citadel.title",
+      "fallback": "Phantom menace"
+    },
+    "description": {
+      "translate": "advancements.mes.phantom_citadel.description",
+      "fallback": "Discover the Phantom Citadel"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "phantom_citadel": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:phantom_citadel"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "phantom_citadel"
+    ]
+  ]
+}
