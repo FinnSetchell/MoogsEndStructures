@@ -2,7 +2,7 @@
 
 ---
 
-## [2.1.2]
+## [2.2.0]
 
 ### Added
 - End chests can hold maps that lead to the Enderkeep Courtyard, the Phantom Citadel, the Mega Ship, the Enderskog, the Starlight Voyager and the Mythic Garden
