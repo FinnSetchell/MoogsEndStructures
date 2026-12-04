@@ -65,13 +65,30 @@
           }
         }
       }
+    },
+    "royalty_mega_ship_crashed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mes:royalty_mega_ship_crashed"
+              ]
+            }
+          }
+        }
+      }
     }
   },
   "requirements": [
     [
       "mega_ship_crashed",
       "mega_ship_crashed_2",
-      "mega_ship_crashed_deepslate"
+      "mega_ship_crashed_deepslate",
+      "royalty_mega_ship_crashed"
     ]
   ]
 }

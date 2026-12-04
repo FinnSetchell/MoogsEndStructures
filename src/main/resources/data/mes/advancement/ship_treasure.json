@@ -25,11 +25,29 @@
           "mes:mega_ship_treasure"
         ]
       }
+    },
+    "royal_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": [
+          "mes:royal_mega_ship_treasure"
+        ]
+      }
+    },
+    "bloody_mary_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": [
+          "mes:bloody_mary_treasure"
+        ]
+      }
     }
   },
   "requirements": [
     [
-      "loot"
+      "loot",
+      "royal_treasure",
+      "bloody_mary_treasure"
     ]
   ]
 }

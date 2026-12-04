@@ -467,6 +467,78 @@
           }
         ]
       }
+    },
+    "royalty_mega_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mes:royalty_mega_ship"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "royalty_mega_ship_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mes:royalty_mega_ship_3"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "bloody_mary": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mes:bloody_mary"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "royalty_mega_ship_crashed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mes:royalty_mega_ship_crashed"
+                ]
+              }
+            }
+          }
+        ]
+      }
     }
   },
   "requirements": [
@@ -495,7 +567,11 @@
       "phantom_citadel",
       "placid_prairie",
       "ruined_pillar",
-      "starlight_voyager"
+      "starlight_voyager",
+      "royalty_mega_ship",
+      "royalty_mega_ship_3",
+      "bloody_mary",
+      "royalty_mega_ship_crashed"
     ]
   ]
 }
