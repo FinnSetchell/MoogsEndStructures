@@ -7,11 +7,12 @@
 ### Added
 - End chests can hold maps that lead to the Enderkeep Courtyard, the Phantom Citadel, the Mega Ship, the Enderskog, the Starlight Voyager and the Mythic Garden
   - The Astral Hideaway's and the Manuscript Shrine's chests are no longer empty: each holds a map
+- Added advancements for finding the Mega Ship, crashed ships, the Phantom Citadel and Enderskog, looting the ship's treasure, and a challenge for finding every End landmark
 
 ### Changed
 - The Phantom Citadel's spawners now pick endermen or phantoms at random
 - A spawner in the crashed deepslate mega ship that did nothing now spawns endermen
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - Chests in the End structures now hold End loot (ender pearls, chorus fruit, shulker shells and more) instead of End city treasure, with the best of it in the hardest places to reach
 - End chests can now hold a spire armor trim or dragon's breath
 
