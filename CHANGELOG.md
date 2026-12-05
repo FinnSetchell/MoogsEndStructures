@@ -12,6 +12,11 @@
   - Mega Ship Maps can lead to them
 - The Bloody Mary, a black and red pirate ship crewed by skeleton pirates in worn netherite
   - Mega Ship Maps can lead to it too
+
+![royal-ships](https://i.moogsmods.com/images/931eb9d6abbe4985beb3e06f2d3c0fc9.png)
+
+![bloody-mary-and-royal-ships](https://i.moogsmods.com/images/10dedf59848b47ab8fcd31d83d220cf0.png)
+
 - Added advancements for finding the Mega Ship, crashed ships, the Phantom Citadel and Enderskog, looting the ship's treasure, and a challenge for finding every End landmark
 
 ### Changed
