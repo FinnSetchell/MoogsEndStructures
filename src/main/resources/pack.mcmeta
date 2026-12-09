@@ -2,9 +2,9 @@
     "pack": {
         "description": "${mod_name}",
         "pack_format": 48,
-        "supported_formats": [48, 121],
+        "supported_formats": [48, 129],
         "min_format": 48,
-        "max_format": 121.0
+        "max_format": 129.0
     },
     "overlays": {
         "entries": [
